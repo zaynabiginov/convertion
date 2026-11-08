@@ -1,0 +1,573 @@
+﻿{
+    "updatedAt":  "2026-11-08T15:38:47Z",
+    "banks":  [
+                  {
+                      "name":  "Agrobank",
+                      "slug":  "agrobank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  13700,
+                                                "buy":  13200
+                                            },
+                                    "GBP":  {
+                                                "sell":  16500,
+                                                "buy":  15400
+                                            },
+                                    "USD":  {
+                                                "sell":  12020,
+                                                "buy":  11930
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Aloqabank",
+                      "slug":  "aloqabank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  14000,
+                                                "buy":  13000
+                                            },
+                                    "GBP":  {
+                                                "sell":  16500,
+                                                "buy":  15500
+                                            },
+                                    "USD":  {
+                                                "sell":  12030,
+                                                "buy":  11940
+                                            },
+                                    "RUB":  {
+                                                "sell":  180,
+                                                "buy":  95
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Anorbank",
+                      "slug":  "anor-bank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  13530,
+                                                "buy":  13140
+                                            },
+                                    "GBP":  {
+                                                "sell":  16870,
+                                                "buy":  15300
+                                            },
+                                    "KZT":  {
+                                                "sell":  29,
+                                                "buy":  17
+                                            },
+                                    "USD":  {
+                                                "sell":  12040,
+                                                "buy":  11975
+                                            },
+                                    "RUB":  {
+                                                "sell":  151,
+                                                "buy":  40
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "APEXBANK",
+                      "slug":  "apexbank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  13900,
+                                                "buy":  12500
+                                            },
+                                    "USD":  {
+                                                "sell":  12020,
+                                                "buy":  11930
+                                            },
+                                    "RUB":  {
+                                                "sell":  147,
+                                                "buy":  30
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Asakabank",
+                      "slug":  "asaka-bank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  14150,
+                                                "buy":  13100
+                                            },
+                                    "GBP":  {
+                                                "sell":  16500,
+                                                "buy":  15500
+                                            },
+                                    "USD":  {
+                                                "sell":  12040,
+                                                "buy":  11960
+                                            },
+                                    "RUB":  {
+                                                "sell":  147,
+                                                "buy":  0
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Asia Alliance Bank",
+                      "slug":  "asia-alliance-bank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  13550,
+                                                "buy":  13300
+                                            },
+                                    "GBP":  {
+                                                "sell":  16480,
+                                                "buy":  15730
+                                            },
+                                    "USD":  {
+                                                "sell":  12025,
+                                                "buy":  11955
+                                            },
+                                    "RUB":  {
+                                                "sell":  148,
+                                                "buy":  120
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "BRB",
+                      "slug":  "qishloq-qurilish-bank",
+                      "rates":  {
+                                    "GBP":  {
+                                                "sell":  16500,
+                                                "buy":  15800
+                                            },
+                                    "EUR":  {
+                                                "sell":  13800,
+                                                "buy":  13100
+                                            },
+                                    "RUB":  {
+                                                "sell":  148,
+                                                "buy":  50
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Garant bank",
+                      "slug":  "savdogar-bank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  15000,
+                                                "buy":  12800
+                                            },
+                                    "GBP":  {
+                                                "sell":  17700,
+                                                "buy":  14800
+                                            },
+                                    "USD":  {
+                                                "sell":  12035,
+                                                "buy":  11935
+                                            },
+                                    "RUB":  {
+                                                "sell":  180,
+                                                "buy":  50
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Hamkorbank",
+                      "slug":  "hamkorbank",
+                      "rates":  {
+                                    "USD":  {
+                                                "sell":  12040,
+                                                "buy":  11930
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Hayot Bank",
+                      "slug":  "hayot-bank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  13600,
+                                                "buy":  13000
+                                            },
+                                    "GBP":  {
+                                                "sell":  16700,
+                                                "buy":  15400
+                                            },
+                                    "KZT":  {
+                                                "sell":  27,
+                                                "buy":  10
+                                            },
+                                    "USD":  {
+                                                "sell":  12020,
+                                                "buy":  11930
+                                            },
+                                    "RUB":  {
+                                                "sell":  147,
+                                                "buy":  70
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Infinbank",
+                      "slug":  "invest-finance-bank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  14000,
+                                                "buy":  12500
+                                            },
+                                    "GBP":  {
+                                                "sell":  16500,
+                                                "buy":  14500
+                                            },
+                                    "USD":  {
+                                                "sell":  12040,
+                                                "buy":  11940
+                                            },
+                                    "RUB":  {
+                                                "sell":  150,
+                                                "buy":  90
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Ipak Yuli Bank",
+                      "slug":  "ipakyulibank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  13340,
+                                                "buy":  12700
+                                            },
+                                    "GBP":  {
+                                                "sell":  16070,
+                                                "buy":  15230
+                                            },
+                                    "USD":  {
+                                                "sell":  12030,
+                                                "buy":  11930
+                                            },
+                                    "RUB":  {
+                                                "sell":  150,
+                                                "buy":  80
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Ipoteka bank",
+                      "slug":  "ipoteka-bank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  13900,
+                                                "buy":  12800
+                                            },
+                                    "GBP":  {
+                                                "sell":  17250,
+                                                "buy":  13800
+                                            },
+                                    "USD":  {
+                                                "sell":  12030,
+                                                "buy":  11915
+                                            },
+                                    "RUB":  {
+                                                "sell":  150,
+                                                "buy":  50
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Kapitalbank",
+                      "slug":  "kapitalbank",
+                      "rates":  {
+                                    "GBP":  {
+                                                "sell":  16460,
+                                                "buy":  15330
+                                            },
+                                    "KZT":  {
+                                                "sell":  27,
+                                                "buy":  24
+                                            },
+                                    "EUR":  {
+                                                "sell":  13440,
+                                                "buy":  12890
+                                            },
+                                    "RUB":  {
+                                                "sell":  145,
+                                                "buy":  118
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "KDB Bank Uzbekiston",
+                      "slug":  "uzkdb-bank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  13800,
+                                                "buy":  13000
+                                            },
+                                    "USD":  {
+                                                "sell":  12045,
+                                                "buy":  11930
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "MKBank",
+                      "slug":  "mikrokreditbank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  13700,
+                                                "buy":  12700
+                                            },
+                                    "GBP":  {
+                                                "sell":  16500,
+                                                "buy":  15500
+                                            },
+                                    "USD":  {
+                                                "sell":  12030,
+                                                "buy":  11915
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "O‘zbekiston Milliy banki",
+                      "slug":  "nbu",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  13450,
+                                                "buy":  13230
+                                            },
+                                    "GBP":  {
+                                                "sell":  16310,
+                                                "buy":  15860
+                                            },
+                                    "KZT":  {
+                                                "sell":  27,
+                                                "buy":  16
+                                            },
+                                    "USD":  {
+                                                "sell":  12030,
+                                                "buy":  11940
+                                            },
+                                    "RUB":  {
+                                                "sell":  150,
+                                                "buy":  115
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "O‘zsanoatqurilishbank",
+                      "slug":  "sanoat-qurilish-bank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  13700,
+                                                "buy":  13350
+                                            },
+                                    "GBP":  {
+                                                "sell":  16400,
+                                                "buy":  15800
+                                            },
+                                    "USD":  {
+                                                "sell":  12040,
+                                                "buy":  11930
+                                            },
+                                    "RUB":  {
+                                                "sell":  147,
+                                                "buy":  0
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Octobank",
+                      "slug":  "ravnaq-bank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  13570,
+                                                "buy":  13250
+                                            },
+                                    "GBP":  {
+                                                "sell":  16000,
+                                                "buy":  15800
+                                            },
+                                    "USD":  {
+                                                "sell":  12020,
+                                                "buy":  11920
+                                            },
+                                    "RUB":  {
+                                                "sell":  148,
+                                                "buy":  80
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Openbank",
+                      "slug":  "smartbank",
+                      "rates":  {
+                                    "USD":  {
+                                                "sell":  12035.16,
+                                                "buy":  11939.16
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Orient Finans Bank",
+                      "slug":  "orient-finans-bank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  13700,
+                                                "buy":  12900
+                                            },
+                                    "GBP":  {
+                                                "sell":  18000,
+                                                "buy":  14800
+                                            },
+                                    "USD":  {
+                                                "sell":  12040,
+                                                "buy":  11930
+                                            },
+                                    "RUB":  {
+                                                "sell":  147,
+                                                "buy":  100
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Poytaxt bank",
+                      "slug":  "poytaxtbank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  13650,
+                                                "buy":  12800
+                                            },
+                                    "GBP":  {
+                                                "sell":  17500,
+                                                "buy":  14500
+                                            },
+                                    "USD":  {
+                                                "sell":  12030,
+                                                "buy":  11920
+                                            },
+                                    "RUB":  {
+                                                "sell":  170,
+                                                "buy":  50
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Tenge Bank",
+                      "slug":  "tenge-bank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  13670,
+                                                "buy":  13070
+                                            },
+                                    "GBP":  {
+                                                "sell":  16620,
+                                                "buy":  15620
+                                            },
+                                    "KZT":  {
+                                                "sell":  26.9,
+                                                "buy":  26.2
+                                            },
+                                    "USD":  {
+                                                "sell":  12030,
+                                                "buy":  11970
+                                            },
+                                    "RUB":  {
+                                                "sell":  147,
+                                                "buy":  80
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Trastbank",
+                      "slug":  "trastbank",
+                      "rates":  {
+                                    "GBP":  {
+                                                "sell":  16450,
+                                                "buy":  15800
+                                            },
+                                    "EUR":  {
+                                                "sell":  13520,
+                                                "buy":  12950
+                                            },
+                                    "RUB":  {
+                                                "sell":  152,
+                                                "buy":  90
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Turon bank",
+                      "slug":  "turonbank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  14500,
+                                                "buy":  12500
+                                            },
+                                    "GBP":  {
+                                                "sell":  17000,
+                                                "buy":  15000
+                                            },
+                                    "USD":  {
+                                                "sell":  12040,
+                                                "buy":  11940
+                                            },
+                                    "RUB":  {
+                                                "sell":  147,
+                                                "buy":  80
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Universal bank",
+                      "slug":  "universalbank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  15000,
+                                                "buy":  13000
+                                            },
+                                    "GBP":  {
+                                                "sell":  18000,
+                                                "buy":  15200
+                                            },
+                                    "USD":  {
+                                                "sell":  12030,
+                                                "buy":  11940
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Xalq Banki",
+                      "slug":  "xalq-bank",
+                      "rates":  {
+                                    "EUR":  {
+                                                "sell":  13500,
+                                                "buy":  12500
+                                            },
+                                    "GBP":  {
+                                                "sell":  19000,
+                                                "buy":  13000
+                                            },
+                                    "KZT":  {
+                                                "sell":  27,
+                                                "buy":  15
+                                            },
+                                    "USD":  {
+                                                "sell":  12030,
+                                                "buy":  11930
+                                            },
+                                    "RUB":  {
+                                                "sell":  147,
+                                                "buy":  50
+                                            }
+                                }
+                  },
+                  {
+                      "name":  "Ziraat Bank",
+                      "slug":  "ziraat-bank-uzbekistan",
+                      "rates":  {
+                                    "USD":  {
+                                                "sell":  12040,
+                                                "buy":  11930
+                                            }
+                                }
+                  }
+              ]
+}

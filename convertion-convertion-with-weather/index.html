@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a2d">
+  <meta name="description" content="Удобный конвертер валют с курсами к узбекскому суму.">
+  <title>Конвертер валют — Convertion.uz</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Convertion.uz — главная">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7 10h16l-4-4M25 22H9l4 4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="7" cy="10" r="2" fill="currentColor"/><circle cx="25" cy="22" r="2" fill="currentColor"/>
+          </svg>
+        </span>
+        <span>convertion.uz</span>
+      </a>
+      <div class="header-actions">
+        <a class="weather-nav-link" href="#weather-section" aria-label="Погода в вашем городе" title="Погода в вашем городе" data-i18n-aria="weatherTitle" data-i18n-title="weatherTitle">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="16.5" cy="7.5" r="3.5" fill="#f5b942"/>
+            <path d="M6.5 19a4 4 0 1 1 .7-7.94A5 5 0 0 1 17 12a3.5 3.5 0 0 1-.5 7H6.5Z" fill="#7db7f5"/>
+            <path d="M16.5 2.5v-1m4.54 1.96.71-.71m1.75 4.75h1m-8-6-.71-.71" stroke="#f5b942" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </a>
+        <div class="header-preferences" role="group" aria-label="Настройки отображения" data-i18n-aria="displayPreferences">
+          <div class="language-control" role="group" aria-label="Выбор языка" data-i18n-aria="languageLabel">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <circle cx="10" cy="10" r="7.1" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M3.3 7.5h13.4M3.3 12.5h13.4M10 2.9c1.8 1.8 2.7 4.2 2.7 7.1s-.9 5.3-2.7 7.1c-1.8-1.8-2.7-4.2-2.7-7.1s.9-5.3 2.7-7.1Z" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+          <select class="language-select" id="language-select" aria-label="Выбор языка" data-i18n-aria="languageLabel">
+              <option value="uz">UZ</option>
+              <option value="ru">RU</option>
+              <option value="en">EN</option>
+          </select>
+          </div>
+          <span class="preferences-divider" aria-hidden="true"></span>
+          <label class="theme-switch">
+            <svg class="theme-icon theme-icon-moon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M15.9 12.3A7.1 7.1 0 0 1 7.7 4.1a7.3 7.3 0 1 0 8.2 8.2Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <svg class="theme-icon theme-icon-sun" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <circle cx="10" cy="10" r="3.3" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10 2.3v1.5m0 12.4v1.5m7.7-7.7h-1.5M3.8 10H2.3m13.1-5.4-1.1 1.1M5.7 14.3l-1.1 1.1m11.1 0-1.1-1.1M5.7 5.7 4.6 4.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <input id="theme-toggle" type="checkbox" role="switch" aria-label="Светлая тема" aria-checked="false">
+            <span class="switch-track" aria-hidden="true"><span></span></span>
+          </label>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="eyebrow">По курсу Центрального банка Узбекистана</span></div>
+        <h1 id="page-title" data-i18n="pageTitle">Конвертер валют</h1>
+        <p data-i18n="pageIntro">Мировые валюты. Понятные цифры. Переводите в сумы и обратно за пару секунд.</p>
+      </section>
+
+      <section class="convertion-card" aria-labelledby="convertion-title">
+        <div class="card-heading">
+          <h2 id="convertion-title" data-i18n="calculator">Калькулятор валют</h2>
+          <div class="live-badge"><span class="live-dot" aria-hidden="true"></span><span data-i18n="autoCalc">Автоматический расчет</span></div>
+        </div>
+        <div class="conversion-layout">
+          <div>
+            <label class="amount-field" for="amount">
+              <span class="field-label" data-i18n="amount">Сумма</span>
+              <span class="number-control">
+                <input class="amount-input" id="amount" type="number" min="0" step="any" value="100" inputmode="decimal">
+                <span class="number-stepper">
+                  <button type="button" data-step="up" aria-label="Увеличить сумму"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m3 7.5 3-3 3 3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                  <button type="button" data-step="down" aria-label="Уменьшить сумму"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                </span>
+              </span>
+            </label>
+            <div class="currency-row">
+              <label>
+                <span class="field-label" data-i18n="from">Из</span>
+                <div class="currency-picker" data-currency-picker>
+                  <select class="currency-select-native" id="from-currency" aria-hidden="true" tabindex="-1"></select>
+                  <button class="currency-picker-trigger" id="from-currency-trigger" type="button" aria-label="Исходная валюта" aria-haspopup="listbox" aria-expanded="false" aria-controls="from-currency-options">
+                    <span class="currency-picker-value"></span><span class="select-arrow" aria-hidden="true"></span>
+                  </button>
+                  <div class="currency-picker-menu" hidden>
+                    <input class="currency-picker-search" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="from-currency-options" aria-label="Поиск валюты" data-i18n-aria="currencySearchLabel" data-i18n-placeholder="currencySearchPlaceholder" autocomplete="off">
+                    <div class="currency-picker-options" id="from-currency-options" role="listbox"></div>
+                    <div class="currency-picker-empty" hidden data-i18n="currencySearchEmpty">Валюта не найдена</div>
+                  </div>
+                </div>
+              </label>
+              <button class="swap-button" id="swap" type="button" aria-label="Поменять валюты местами" title="Поменять валюты местами">
+                <svg class="swap-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M3.5 6.5h12l-3-3m4 10h-12l3 3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <label>
+                <span class="field-label" data-i18n="to">В</span>
+                <div class="currency-picker" data-currency-picker>
+                  <select class="currency-select-native" id="to-currency" aria-hidden="true" tabindex="-1"></select>
+                  <button class="currency-picker-trigger" id="to-currency-trigger" type="button" aria-label="Целевая валюта" aria-haspopup="listbox" aria-expanded="false" aria-controls="to-currency-options">
+                    <span class="currency-picker-value"></span><span class="select-arrow" aria-hidden="true"></span>
+                  </button>
+                  <div class="currency-picker-menu" hidden>
+                    <input class="currency-picker-search" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="to-currency-options" aria-label="Поиск валюты" data-i18n-aria="currencySearchLabel" data-i18n-placeholder="currencySearchPlaceholder" autocomplete="off">
+                    <div class="currency-picker-options" id="to-currency-options" role="listbox"></div>
+                    <div class="currency-picker-empty" hidden data-i18n="currencySearchEmpty">Валюта не найдена</div>
+                  </div>
+                </div>
+              </label>
+            </div>
+          </div>
+          <div class="result-panel" aria-live="polite">
+            <div class="result-label" data-i18n="result">Результат</div>
+            <div class="result-amount" id="result">—</div>
+            <p class="rate-line" id="rate-line"></p>
+            <p class="updated-line" id="updated-line" data-i18n="loadingRates">Загружаем официальный курс…</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="rates-tabs" role="tablist" aria-label="Разделы курсов валют" data-i18n-aria="ratesTabsLabel">
+        <button class="rates-tab" id="rates-tab" type="button" role="tab" aria-selected="true" aria-controls="rates" tabindex="0" data-i18n="worldCurrenciesTab">Мировые валюты</button>
+        <button class="rates-tab" id="bank-rates-tab" type="button" role="tab" aria-selected="false" aria-controls="bank-rates" tabindex="-1" data-i18n="bankRatesTab">Курсы коммерческих банков</button>
+      </div>
+      <section class="rates-section" id="rates" role="tabpanel" tabindex="0" aria-labelledby="rates-tab">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker" data-i18n="currencies">МИРОВЫЕ ВАЛЮТЫ</div>
+            <h2 id="rates-title" data-i18n="ratesTitle">Текущие курсы валют</h2>
+          </div>
+          <div class="rate-tools">
+            <label class="rate-search">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <input id="rate-search" type="search" autocomplete="off" placeholder="Поиск по стране или валюте" aria-label="Поиск по стране или валюте">
+            </label>
+            <label class="rate-amount-control">
+              <span data-i18n="rateAmount">Сумма</span>
+              <span class="number-control">
+                <input id="rate-amount" type="number" min="0" step="any" value="1" inputmode="decimal" aria-label="Сумма для расчёта курса">
+                <span class="number-stepper">
+                  <button type="button" data-step="up" aria-label="Увеличить сумму"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m3 7.5 3-3 3 3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                  <button type="button" data-step="down" aria-label="Уменьшить сумму"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                </span>
+              </span>
+            </label>
+            <span class="section-note" id="rates-note" data-i18n="ratesNote">Сумма в валюте → UZS</span>
+            <label class="rate-switch">
+              <span data-i18n="reverseRates">Курс наоборот</span>
+              <input id="rate-view-toggle" type="checkbox" role="switch" aria-label="Показать обратный курс">
+              <span class="switch-track" aria-hidden="true"><span></span></span>
+            </label>
+          </div>
+        </div>
+        <p class="rate-count" id="rate-count" aria-live="polite"></p>
+        <div class="rates-grid" id="rates-grid"></div>
+        <div class="rates-more-wrap">
+          <button class="rates-more" id="rates-more" type="button" aria-expanded="false" data-i18n="showAllRates">Показать все курсы</button>
+        </div>
+        <p class="rate-empty" id="rate-empty" hidden data-i18n="noRatesFound">Ничего не найдено</p>
+      </section>
+
+      <section class="commercial-rates-section" id="bank-rates" role="tabpanel" tabindex="0" aria-labelledby="bank-rates-tab" hidden>
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker" data-i18n="bankRatesKicker">КУРСЫ БАНКОВ</div>
+            <h2 id="bank-rates-title" data-i18n="bankRatesTitle">Курсы коммерческих банков</h2>
+          </div>
+        </div>
+        <div class="bank-filter-controls" aria-label="Фильтры курсов банков" data-i18n-aria="bankFiltersLabel">
+          <label class="bank-filter-label">
+            <span data-i18n="bankFilterSearch">Банк</span>
+            <input id="bank-filter-search" type="search" autocomplete="off">
+          </label>
+          <div class="bank-filter-label">
+            <span data-i18n="bankFilterCurrency">Валюта</span>
+            <select id="bank-filter-currency" data-i18n-aria="bankFilterCurrency">
+              <option value="all" data-i18n="bankFilterAllCurrencies">Все валюты</option>
+              <option value="USD">USD</option><option value="RUB">RUB</option><option value="EUR">EUR</option>
+              <option value="GBP">GBP</option><option value="KZT">KZT</option>
+            </select>
+          </div>
+          <div class="bank-filter-label">
+            <span data-i18n="bankFilterRate">Фильтровать по цене</span>
+            <select id="bank-filter-type" data-i18n-aria="bankFilterRate">
+              <option value="buy" data-i18n="bankBuy">Покупка</option>
+              <option value="sell" data-i18n="bankSell">Продажа</option>
+            </select>
+          </div>
+          <label class="bank-filter-label">
+            <span data-i18n="bankFilterMinimum">Цена от</span>
+            <input id="bank-filter-min" type="number" min="0" step="any" inputmode="decimal">
+          </label>
+          <label class="bank-filter-label">
+            <span data-i18n="bankFilterMaximum">Цена до</span>
+            <input id="bank-filter-max" type="number" min="0" step="any" inputmode="decimal">
+          </label>
+        </div>
+        <div class="bank-rates-table-wrap">
+          <table class="bank-rates-table">
+            <thead>
+              <tr>
+                <th scope="col" aria-sort="ascending"><button class="bank-sort-button" type="button" data-bank-sort="bank"><span data-i18n="bankName">Банк</span><span class="bank-sort-indicator" aria-hidden="true">↑</span></button></th>
+                <th scope="col" aria-sort="none"><button class="bank-sort-button" type="button" data-bank-sort="currency"><span data-i18n="bankCurrency">Валюта</span><span class="bank-sort-indicator" aria-hidden="true"></span></button></th>
+                <th scope="col" aria-sort="none"><button class="bank-sort-button" type="button" data-bank-sort="buy"><span data-i18n="bankBuy">Покупка</span><span class="bank-sort-indicator" aria-hidden="true"></span></button></th>
+                <th scope="col" aria-sort="none"><button class="bank-sort-button" type="button" data-bank-sort="sell"><span data-i18n="bankSell">Продажа</span><span class="bank-sort-indicator" aria-hidden="true"></span></button></th>
+              </tr>
+            </thead>
+            <tbody id="bank-rates-body" aria-live="polite"></tbody>
+          </table>
+        </div>
+        <p class="bank-rates-count" id="bank-rates-count" aria-live="polite"></p>
+        <p class="bank-rates-empty" id="bank-rates-empty" hidden data-i18n="bankRatesNoResults">По заданным фильтрам курсы не найдены.</p>
+        <p class="bank-rates-status" id="bank-rates-status" role="status" aria-live="polite"></p>
+        <p class="bank-rates-disclaimer">
+          <span data-i18n="bankRatesDisclaimer">Курсы покупки и продажи предоставляет Bank.uz; перед обменом уточняйте курс в банке.</span>
+          <a class="bank-rates-source" href="https://bank.uz/uz/currency" target="_blank" rel="noopener noreferrer" data-i18n="bankRatesSource">Источник: Bank.uz</a>
+        </p>
+      </section>
+
+      <dialog class="history-dialog" id="history-dialog" aria-labelledby="history-title">
+        <div class="history-dialog-inner">
+          <div class="history-heading">
+            <div>
+              <h2 id="history-title"></h2>
+              <p id="history-subtitle"></p>
+            </div>
+            <button class="history-close" id="history-close" type="button" aria-label="Закрыть" data-i18n-aria="historyClose" data-i18n-title="historyClose">×</button>
+          </div>
+          <div class="history-controls">
+            <label for="history-from"><span data-i18n="historyFrom">С даты</span><input id="history-from" type="date"></label>
+            <label for="history-to"><span data-i18n="historyTo">По дату</span><input id="history-to" type="date"></label>
+            <div class="history-tools">
+              <div class="history-presets" role="group" aria-label="Быстрый выбор периода" data-i18n-aria="historyPresets">
+                <button class="history-tool-button" type="button" data-history-range="1m" data-i18n="history1m">1 мес.</button>
+                <button class="history-tool-button" type="button" data-history-range="3m" data-i18n="history3m">3 мес.</button>
+                <button class="history-tool-button" type="button" data-history-range="6m" data-i18n="history6m">6 мес.</button>
+                <button class="history-tool-button" type="button" data-history-range="1y" data-i18n="history1y">1 год</button>
+                <button class="history-tool-button" type="button" data-history-range="3y" data-i18n="history3y">3 года</button>
+                <button class="history-tool-button" type="button" data-history-range="5y" data-i18n="history5y">5 лет</button>
+                <button class="history-tool-button" type="button" data-history-range="7y" data-i18n="history7y">7 лет</button>
+                <button class="history-tool-button" type="button" data-history-range="all" data-i18n="historyAll">Всё</button>
+              </div>
+              <div class="history-zoom" role="group" aria-label="Масштаб графика" data-i18n-aria="historyZoom">
+                <button class="history-tool-button" id="history-zoom-out" type="button" aria-label="Отдалить график" data-i18n-aria="historyZoomOut" data-i18n-title="historyZoomOut">−</button>
+                <button class="history-tool-button" id="history-zoom-in" type="button" aria-label="Приблизить график" data-i18n-aria="historyZoomIn" data-i18n-title="historyZoomIn">+</button>
+                <button class="history-tool-button" id="history-zoom-reset" type="button" data-i18n="historyReset" data-i18n-title="historyReset">Сбросить масштаб</button>
+              </div>
+            </div>
+          </div>
+          <p class="history-hint" data-i18n="historyHelp">Колесо мыши — масштаб, перетаскивание — сдвиг графика, наведите курсор для значений. Потяните за нижний правый угол окна, чтобы изменить его размер.</p>
+          <p class="history-status" id="history-status" role="status" aria-live="polite"></p>
+          <div class="history-stats" id="history-stats" aria-label="Статистика за период" data-i18n-aria="historyStats">
+            <div class="history-stat"><span data-i18n="historyLatest">Последнее значение</span><strong id="history-stat-latest">—</strong></div>
+            <div class="history-stat"><span data-i18n="historyMinimum">Минимум</span><strong id="history-stat-min">—</strong></div>
+            <div class="history-stat"><span data-i18n="historyMaximum">Максимум</span><strong id="history-stat-max">—</strong></div>
+            <div class="history-stat"><span data-i18n="historyAverage">Среднее</span><strong id="history-stat-average">—</strong></div>
+            <div class="history-stat"><span data-i18n="historyChange">Изменение за период</span><strong id="history-stat-change">—</strong></div>
+          </div>
+          <div class="history-chart" id="history-chart">
+            <div class="history-tooltip" id="history-tooltip" hidden><strong></strong><span></span></div>
+          </div>
+          <div class="history-scrollbar">
+            <span class="history-scrollbar-label" id="history-scroll-start"></span>
+            <div class="history-scroll-track" id="history-scroll-track" role="scrollbar" tabindex="0" aria-orientation="horizontal" aria-controls="history-chart" aria-label="Прокрутка периода графика" data-i18n-aria="historyScrollbar">
+              <span class="history-scroll-thumb" id="history-scroll-thumb"></span>
+            </div>
+            <span class="history-scrollbar-label" id="history-scroll-end"></span>
+          </div>
+        </div>
+      </dialog>
+
+      <section class="weather-section" id="weather-section" aria-labelledby="weather-title">
+        <h2 id="weather-title" data-i18n="weatherTitle">Погода в вашем городе</h2>
+        <iframe
+          class="weather-frame"
+          id="weather-frame"
+          src="weather/index.html"
+          title="Прогноз погоды"
+          data-i18n-title="weatherFrameTitle"
+          allow="geolocation"
+          height="900"
+          scrolling="no"
+        ></iframe>
+        <script>
+          const weatherFrame = document.querySelector("#weather-frame");
+          window.addEventListener("message", (event) => {
+            if (event.source !== weatherFrame.contentWindow || !event.data || event.data.type !== "weather-frame-height") return;
+            if (Number.isFinite(event.data.height)) weatherFrame.style.height = `${Math.ceil(event.data.height)}px`;
+          });
+        </script>
+      </section>
+
+      <section class="about-section" aria-labelledby="about-title">
+        <h2 id="about-title" data-i18n="aboutTitle">Коротко о сайте</h2>
+        <div class="about-grid">
+          <article class="about-card">
+            <span class="about-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <ellipse cx="12" cy="5" rx="8" ry="3" />
+                <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3" />
+              </svg>
+            </span>
+            <h3 data-i18n="aboutDataTitle">Источник данных</h3>
+            <p data-i18n="aboutDataText">Официальный источник курсов — Центральный банк Республики Узбекистан. Конвертер использует опубликованные им данные для расчётов к узбекскому суму.</p>
+          </article>
+          <article class="about-card">
+            <span class="about-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="8" cy="8" r="5" />
+                <path d="M8 5v6m-2-2c.55.67 1.2 1 2 1s1.45-.33 2-1M13 5.2c2.8.47 5 2.9 5 5.8a6 6 0 0 1-10.2 4.25M16 14l3.5 2 2-3.5" />
+              </svg>
+            </span>
+            <h3 data-i18n="aboutCurrenciesTitle">Поддерживаемые валюты</h3>
+            <p data-i18n="aboutCurrenciesText">Доступны десятки валют, включая доллар США, евро, российский рубль и валюты стран региона. Курсы можно посмотреть к узбекскому суму.</p>
+          </article>
+          <article class="about-card">
+            <span class="about-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="m3 9 9-6 9 6M5 10h14M6 10v8m4-8v8m4-8v8m4-8v8M4 19h16M3 22h18" />
+              </svg>
+            </span>
+            <h3 data-i18n="aboutBanksTitle">Коммерческие банки</h3>
+            <p data-i18n="aboutBanksText">Курсы покупки и продажи автоматически загружаются с Bank.uz. Здесь отображаются доступные предложения банков и время получения данных. Перед обменом уточните курс в банке.</p>
+          </article>
+          <article class="about-card">
+            <span class="about-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M7 7h12l-3-3m3 3-3 3M17 17H5l3 3m-3-3 3-3" />
+              </svg>
+            </span>
+            <h3 data-i18n="aboutUsageTitle">Как пользоваться</h3>
+            <p data-i18n="aboutUsageText">Введите сумму и выберите валюты — результат появится автоматически. Нажмите кнопку со стрелками, чтобы поменять направление обмена. Курсы банков можно сравнить в отдельном разделе.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-copy">
+        <span>© 2025–<span id="current-year"></span> convertion.uz</span>
+        <span class="footer-separator" aria-hidden="true">·</span>
+        <span data-i18n="footer">Курсы валют Центрального банка Узбекистана</span>
+        <span class="footer-separator" aria-hidden="true">·</span>
+        <span><span data-i18n-content="weatherDataCredit">Данные погоды:</span> <a class="weather-source" href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a></span>
+      </p>
+      <a class="footer-github" href="https://github.com/zaynabiginov/convertion" target="_blank" rel="noopener noreferrer" data-i18n-aria="githubLink" aria-label="Открыть проект Convertion.uz на GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.75-1.32-3.75-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.53 2.45 3.73 1.86.1-.72.39-1.2.7-1.48-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.04-1.14 3.04-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.3-2.61 5.25-5.1 5.53.4.34.75 1 .75 2.02v3c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/>
+        </svg>
+        <span data-i18n="githubLink">Проект на GitHub</span>
+      </a>
+    </footer>
+  </div>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
